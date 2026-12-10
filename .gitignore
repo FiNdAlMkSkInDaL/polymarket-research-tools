@@ -1,0 +1,19 @@
+# Only individually reviewed source and documentation belong in this repository.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/inspect_paper_capture.py
+!/isolated_market_books.py
+!/market_books.py
+!/paper_capture.py
+!/paper_catalog.py
+!/paper_dota2_sports_observer.py
+!/paper_historical_universe.py
+!/paper_reference.py
+!/paper_sports_status_observer.py
+!/perps_history.py
+!/pmdata_public.py
+!/test_market_books.py
+!/test_paper_capture.py
+!/test_public_inputs.py

@@ -1,0 +1,4 @@
+aiohttp>=3.11,<4
+pyarrow>=16
+requests>=2.31,<3
+zstandard>=0.22,<1
